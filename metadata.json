@@ -1,0 +1,6 @@
+{
+  "name": "Khellyr TITAN EDR and Antivirus Builder",
+  "description": "An interactive Khellyr TITAN Endpoint Detection & Response (EDR) builder and dashboard. Features modular Rust/C++ agent source code, real-time threat analysis, Windows compilation instructions, and an interactive behavior simulation playground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
